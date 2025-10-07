@@ -1,0 +1,21 @@
+.comboBox {
+    width: 15rem;
+    height: 3.2rem;
+    user-select: none;
+}
+
+.comboBox-selected {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    border: 0.1rem solid #ccc;
+    padding: 0 0.8rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.comboBox-selected:hover {
+    border-color: #888;
+}

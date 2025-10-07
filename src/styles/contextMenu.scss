@@ -1,0 +1,28 @@
+
+.context-menu {
+    position: absolute;
+    border: 0.1rem solid #ccc;
+    border-radius: 0.4rem;
+    background-color: #fff;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 1000;
+    max-height: 15rem;
+    overflow-y: auto;
+    box-shadow: 0 0.2rem 0.6rem rgba(0,0,0,0.15);
+
+    .context-menu-item {
+        padding: 0 0.8rem;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #f0f0f0;
+        }
+
+        &.active {
+            background-color: #e6f0ff;
+            font-weight: bold;
+        }
+    }
+}

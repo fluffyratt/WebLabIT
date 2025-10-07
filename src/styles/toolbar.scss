@@ -1,0 +1,41 @@
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+
+    .toolbar-group-container {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+
+        .toolbar-group-title {
+            display: flex;
+            font-size: 1.6rem;
+        }
+
+        .toolbar-group {
+            display: flex;
+            gap: 0.4rem;
+            border: 0.1rem solid #ccc;
+            border-radius: 0.4rem;
+            padding: 1.6rem 0.8rem 0.8rem 0.8rem;
+
+            .toolbar-group-inputs, .toolbar-group-buttons {
+                display: flex;
+                flex-direction: column;
+                gap: 1.6rem;
+            }
+
+            .toolbar-group-inputs {
+                .toolbar-file {
+                    display: none;
+                }
+
+                .column-inputs {
+                    display: flex;
+                    gap: 0.8rem;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,23 @@
+.button-style {
+    display: flex;
+    align-items: center;
+    height: 3.2rem;
+    width: 15rem;
+    border: 0.1rem solid currentColor;
+    background-color: transparent;
+    padding: 0 0.8rem;
+    border-radius: 0.4rem;
+    outline: none;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover:not(:disabled) {
+        background-color: rgba(0,0,0,0.05);
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: default;
+    }
+}
